@@ -1,6 +1,6 @@
 def is_equal(a, b):
     # Check if a is equal to b.
-    pass
+    return a == b
 
 
 def is_greater(a, b):
